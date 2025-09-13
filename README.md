@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/hamibot-hamibot-mcp-server-badge.png)](https://mseep.ai/app/hamibot-hamibot-mcp-server)
+
 # 🤖 Hamibot MCP Server
 
 Hamibot MCP Server 是一个基于 Model Context Protocol (MCP) 的服务器实现，用于与 Hamibot API 进行交互。它提供了一系列工具来管理和控制 Hamibot 设备及脚本。
